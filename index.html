@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Cintaku - Halaman Utama</title>
+    <style>
+        body { font-family: 'Georgia', serif; background: linear-gradient(to bottom, #f5f5dc, #e6e6fa); color: #333; margin: 0; padding: 20px; text-align: center; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+        h1 { color: #8b4513; }
+        nav { margin: 20px; }
+        nav a { margin: 0 10px; text-decoration: none; color: #8b4513; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .content { max-width: 600px; margin: auto; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html"></a><a href="letter.html"></a><a href="gallery.html"></a><a href="message.html"></a>
+    </nav>
+    <div class="content">
+        <h1>Selamat Datang di Surat Cintaku</h1>
+        <p>Klik halaman berikut untuk membaca suratku yang penuh cinta. Aku mencintaimu lebih dari segalanya. ❤️</p>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Cintaku untukmu</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to bottom, #f5f5dc, #e6e6fa);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .letter {
+            background: #fff;
+            border: 2px solid #d4a574;
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 600px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .letter::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-bottom: 10px solid #d4a574;
+        }
+        h1 {
+            text-align: center;
+            color: #8b4513;
+            margin-bottom: 20px;
+        }
+        #typed-text {
+            font-size: 1.1em;
+            line-height: 1.6;
+            white-space: pre-line;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            background-color: #8b4513;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #a0522d;
+        }
+    </style>
+</head>
+<body>
+    <div class="letter">
+        <h1>Surat Cintaku</h1>
+        <div id="typed-text"></div>
+        <button onclick="alert('Aku juga mencintaimu, sayang! ❤️')">Balas Suratku</button>
+    </div>
+
+    <script>
+        const text = `Kepada yang paling aku cintai,
+
+Aku ingin mengatakan betapa beruntungnya aku memiliki kamu di hidupku. Setiap hari bersamamu adalah petualangan yang indah, penuh tawa dan cinta. Maafkan aku jika pernah membuatmu sedih, aku berjanji akan selalu ada untukmu.
+
+Aku mencintaimu lebih dari kata-kata bisa ungkapkan.
+
+Dengan cinta selamanya,
+[Nama Kamu]`;
+
+        let index = 0;
+        const speed = 50; // Kecepatan ketik (ms per karakter)
+
+        function typeWriter() {
+            if (index < text.length) {
+                document.getElementById('typed-text').innerHTML += text.charAt(index);
+                index++;
+                setTimeout(typeWriter, speed);
+            }
+        }
+
+        window.onload = typeWriter;
+
+        // Opsional: Tambahkan musik latar (ganti URL dengan file MP3 Anda)
+        // const audio = new Audio('path/to/your/romantic-song.mp3');
+        // audio.loop = true;
+        // audio.play();
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Gift Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="card" id="giftCard">
+            <div class="card-front">
+                <div class="cover-content">
+                    <h1>Klik untuk Membuka 🎁</h1>
+                </div>
+            </div>
+            <div class="card-inside">
+                <h2>Selamat! 🎉</h2>
+                <p>Halo [Nama Penerima],</p>
+                <p>Semoga harimu menyenangkan dan penuh keberkahan. Ini adalah hadiah kecil dariku!</p>
+                <div class="gift-code">KODE: HAPPY2026</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
